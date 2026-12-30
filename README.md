@@ -25,16 +25,3 @@ I am a 15-year-old builder working across Python fundamentals, full-stack curios
 
 ---
 
-## Current Snapshot
-
-| Category | Current Focus | Notes |
-| :--- | :--- | :--- |
-| **Current Day / Pace** | Active daily/session progression | Tracking lessons, practice scripts, and security takeaways as each topic lands |
-| **Latest Topic** | Indexing, slicing, and core Python fundamentals | Bridging syntax mechanics with edge cases, parsers, and logic checks |
-| **Next Up** | Deeper control flow, data structures, and tooling | Applying fundamentals to sharper scripts and security workflows |
-| **Secondary Grind** | AI agent workflows & offensive security | Learning how systems, databases, and access boundaries behave in practice |
-
----
-
-## Live Progress Log
-
