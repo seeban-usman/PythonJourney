@@ -1,0 +1,7 @@
+print(True)
+print(False)
+print(type(True))
+print(bool())
+print(bool(1))
+print(bool(""))
+print(bool(None))
