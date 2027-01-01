@@ -48,7 +48,7 @@ Working step by step through **DataWithBaraa's Python course** alongside hands-o
 | **Boolean Functions & Operators** | `relational_operators.py`, `logical_operators.py`, `membership_operators.py`, `identity_operators.py`, `basic.py`, `basic_usage_understanding.py`, `functions.py`, `challenge_1.py`–`challenge_5.py` | Value vs. identity (`==` vs. `is`), operator precedence, and allowlist/blocklist or access checks | Completed |
 | **Control Flow: Conditionals** | `independent-if.py`, `inline_line_if.py`, `match_case.py`, `grading.py`, `password_challenge.py`, `challenge_1.py` | Branching order, edge cases, and validation rules govern what gets allowed or blocked | Completed |
 | **Control Flow: Loops** | `for.py`, `while_loops.py`, `while_chal.py`, `break_cont_pass.py`, `for_else.py`, `for_else_challenge.py`, `nested_loops.py`, `loops_use_cases.py`, `real_world_app_1.py`, `real_world_app_2.py`, `star_challenge.py`, `table_challenge.py` | Loop exits (`break`), completion checks (`for-else`), and nested loops over structured records | Completed |
-| **Data Structures: Lists** *(Latest: Combining)* | `basic.py`, `indexing.py`, `slicing.py`, `nested.py`, `unpacking.py`–`unpacking_3.py`, `exploring.py`, `list_func.py`, `adding.py`, `updating.py`, `removing.py`, `sorting.py`, `copying.py`, `copying_test.py`, `combining.py` | Combining with `+`, grouping nested lists, mutating in place with `extend()`, and pairing with `zip()` | **Latest** |
+| **Data Structures: Lists** *(Latest: Combining)* | `basic.py`, `indexing.py`, `slicing.py`, `nested.py`, `unpacking.py`–`unpacking_3.py`, `exploring.py`, `list_func.py`, `adding.py`, `updating.py`, `removing.py`, `sorting.py`, `copying.py`, `copying_test.py`, `combining.py`, `map_filter.py`, `iterators.py` | **Latest** |
 
 ---
 
@@ -106,6 +106,8 @@ PythonJourney/
 ├── Data Structures/
 │   └── Lists/
 │       ├── adding.py
+│       ├── iterators.py
+│       ├── map_filter.py
 │       ├── basic.py
 │       ├── combining.py
 │       ├── copying.py
